@@ -44,7 +44,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: `Does this work on mobile?`,
-    a: `Yes. One finger orbits, pinch zooms, and the specification drawer becomes a bottom sheet. If WebGL is unavailable, the same labels and drawer sit on a flat exploded poster. Reduced motion skips the automatic explode and holds a still plate.`,
+    a: `Yes. One finger orbits, pinch zooms, and the specification drawer becomes a bottom sheet. If WebGL is unavailable, the same labels and drawer sit on a flat exploded poster. Reduced motion holds a still plate: no breath, no blink, and no spin.`,
   },
   {
     q: `Is this an official SpaceXAI product?`,

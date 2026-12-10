@@ -27,7 +27,7 @@ The Orb is a personified sphere with two stadium-capsule eyes. Eyes stay parente
 Every Thermal Vein and Photonic Bus segment has a named origin and destination in `src/data/systems.ts`. No floating tubes.
 
 ## Quality law
-If internals look like random sci-fi gizmos, rebuild. 60fps assembled desktop, ≥30fps exploded. WebGL fail → CSS 2.5D poster + same HUD. `prefers-reduced-motion` skips auto-camera and auto-explode.
+If internals look like random sci-fi gizmos, rebuild. 60fps assembled desktop, ≥30fps exploded. WebGL fail → CSS 2.5D poster + same HUD. `prefers-reduced-motion` skips breath, blink, spin, and camera ease.
 
 ## Autonomy
 Invent missing near-future spec details. Keep them physically consistent. Independent design study, not an official SpaceXAI product. Disclaimer required.

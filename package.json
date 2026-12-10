@@ -1,8 +1,9 @@
 {
   "name": "grok-bot-exploded",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "license": "MIT",
+  "homepage": "https://grok-bot-exploded.vercel.app/",
   "type": "module",
   "scripts": {
     "dev": "vite",

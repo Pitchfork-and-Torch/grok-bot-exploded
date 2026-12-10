@@ -1,5 +1,11 @@
 # STATUS
 
+## 2026-12-10
+
+- Desktop wheel on the stage scrolls the page once the model is fully open, and scrolls back up once it is fully shut.
+- Reduced-motion text matches the page: the model does not explode on its own.
+- Version 1.0.1. Homepage is https://grok-bot-exploded.vercel.app/
+
 ## 2026-09-22 ship
 
 - Spec copied into docs/SPEC.md. Scaffold is Vite 6, React 19, TypeScript, React Three Fiber, drei, GSAP, Zustand.
