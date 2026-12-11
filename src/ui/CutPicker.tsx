@@ -23,14 +23,29 @@ export function CutPicker() {
   const cut = useStudio((s) => s.cut)
   const setCut = useStudio((s) => s.setCut)
   return (
-    <div className="rail cuts" role="radiogroup" aria-label="Hull cut">
+    <div
+      className="rail cuts"
+      role="radiogroup"
+      aria-label="Hull cut"
+      onKeyDown={(event) => {
+        const delta = event.key === 'ArrowRight' || event.key === 'ArrowDown' ? 1 : event.key === 'ArrowLeft' || event.key === 'ArrowUp' ? -1 : 0
+        if (!delta) return
+        event.preventDefault()
+        const index = CUTS.indexOf(cut)
+        const next = CUTS[(index + delta + CUTS.length) % CUTS.length]
+        setCut(next)
+        event.currentTarget.querySelector<HTMLButtonElement>(`[data-choice="${next}"]`)?.focus()
+      }}
+    >
       {CUTS.map((id) => (
         <button
           key={id}
           type="button"
           role="radio"
+          data-choice={id}
           aria-checked={cut === id}
           aria-label={CUT_LABEL[id]}
+          title={CUT_LABEL[id]}
           className={cut === id ? 'cut on' : 'cut'}
           onClick={() => setCut(id)}
         >

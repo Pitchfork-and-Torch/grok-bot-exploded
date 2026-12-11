@@ -27,6 +27,7 @@ export function CalloutBridge() {
     v.set(motion.hitX, motion.hitY, motion.hitZ).project(camera)
     if (v.z > 1) {
       el.classList.remove('on')
+      if (line) line.style.opacity = '0'
       return
     }
     const x = (v.x * 0.5 + 0.5) * size.width

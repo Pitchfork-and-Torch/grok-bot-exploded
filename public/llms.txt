@@ -4,4 +4,4 @@ The page is one object, not a product landing page. A slider, the E key, or desk
 
 The internals are speculative fiction. They are not a real bill of materials and this is not an official SpaceXAI or xAI product.
 
-If WebGL is missing, the same labels sit on a flat poster. Reduced motion skips the automatic explode.
+If WebGL is missing, the same labels sit on a flat poster. Reduced motion holds a still plate: no breath, no blink, and no spin.

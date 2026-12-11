@@ -38,7 +38,7 @@ Easter egg GB-TW-13 Towel Clip. Visible only at explode >= 0.85. Not in the rail
 
 ## Interaction
 
-Hero idle, then a 1.4 s assembled hold, a blink, and an auto-explode to 0.62. Skip that intro when `prefers-reduced-motion` is set. Slider 0 to 1, desktop wheel on the stage, keys E and A. GSAP owns the explode ease, including a short overshoot toward 1.04 on cinematic moves. Hover: callout, siblings dim, crosshair. Click: isolate, drawer, one-axis spin. Esc resets the view. Keys: E explode, A assemble, X x-ray, C cross-section, M mute, 1-9 isolate the first nine systems, 0 isolates the toolbus.
+The model stays assembled on load. After 1.4 seconds it blinks once. Reduced motion skips that blink, plus breath and spin. Slider 0 to 1, desktop wheel on the stage, keys E and A. Once the model is fully open, a further downward wheel scrolls the page. GSAP owns the explode ease, including a short overshoot toward 1.04 on cinematic moves. Hover: callout, siblings dim, crosshair. Click: isolate, drawer, one-axis spin. Esc resets the view. Keys: E explode, A assemble, X x-ray, C cross-section, M mute, 1-9 isolate the first nine systems, 0 isolates the toolbus.
 
 Modes: Assembled, Exploded (about 0.85), X-Ray (shell near 12 percent, bus brighter), Cross (clipping plane), Isolate, Spin. Colorway and cut rails are instant.
 

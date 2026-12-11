@@ -79,8 +79,12 @@ export function App() {
     if (!el) return
     const onWheel = (event: WheelEvent) => {
       if (window.matchMedia('(pointer: coarse)').matches) return
+      if (event.deltaY === 0) return
       const studio = useStudio.getState()
-      if (window.scrollY > 8 && event.deltaY > 0 && studio.explodeTarget >= 0.98) return
+      const down = event.deltaY > 0
+      // Wheel opens and closes the model. Once it is fully open or fully shut, let the page scroll.
+      if (down && studio.explodeTarget >= 0.999) return
+      if (!down && studio.explodeTarget <= 0.001 && window.scrollY > 8) return
       event.preventDefault()
       studio.nudgeExplode(motion.explode + Math.sign(event.deltaY) * 0.035)
     }
